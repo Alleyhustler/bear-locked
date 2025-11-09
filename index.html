@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bear Locked</title>
+    <link href="style.css" rel="stylesheet" type="text/css" media="all">
+    
+    <style>
+    @font-face {
+    font-family: 'n';
+    src: url('fonts/thickPixels.otf')
+    }
+    
+    @font-face {
+font-family: starlight;
+src: url(https://dl.dropbox.com/s/cfcp07kvx3qut4s/starlight.ttf);
+}
+    
+    .easteregg:hover {
+      color: yellow;
+      
+    }
+
+#warning {
+	scrollbar-width: thin;
+	scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+#toys {
+  scrollbar-width: thin;
+	scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+::webkit-scrollbar {
+  
+  width: 4px;
+  
+}
+
+    body {
+      color: white;
+      font-size: 10px;
+      background: #000111;
+      font-family: 'n', Sans-Serif;
+      background: black url("images/background/backgroundgimp.jpg") no-repeat;
+      background-size: 1400px;
+      background-position-y: -145px;
+    }
+    
+   
+    
+    #box {
+      width: 600px;
+      height: 400px;
+      background: #03121f;
+      border: 3px double #010a12;
+      border-radius: 1.2%;
+      position: relative;
+      margin: auto;
+      background-image: url('images/background/stripes.png');
+      background-size: 10px;
+      padding: 10px;
+      
+    }
+    
+    #box #warning {
+      background: rgba(3, 16, 26, 0.1);
+      border-radius: 1.2%;
+      float: right;
+      width: 320px;
+      border: 4px solid rgba(255, 255, 255, 0.05);
+      background-image: url('images/background/stripes.png');
+      background-size: 10px;
+      padding: 30px;
+      text-align: center;
+      height: 72%;
+      overflow-y: scroll;
+      overflow-x: hidden;
+    }
+    
+    
+    #box #toys {
+      
+      background: rgba(255, 255, 255, 0.01);
+      border-radius: 1.2%;
+      float: left;
+      width: 130px; 
+      border: 4px ridge rgba(255, 255, 255, 0.15);
+      background-image: url('images/background/zoom.png');
+      background-size: 200px;
+      padding: 30px;
+      height: 70.3%;
+      bottom: -40px;
+      position: relative;
+      overflow-y: auto;
+      overflow-x: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+      
+   
+    
+    
+    @keyframes flicker { 0% { filter: brightness(0.63); }; 1% {filter: brightness(0.46); }; 2% { filter: brightness(0.95); }; 3% { filter: brightness(0.37); }; 4% { filter: brightness(0.78); }; 5% { opacity: 0.41 }; 6% { opacity: 1.14 }; 7% { opacity: 0.9 }; 8% { opacity: 0.43; }; 9% { opacity: 1.17; }; 10% { opacity: 0.48 }; 11% { opacity: 0.94 }; 12% { opacity: 0.91 }; 13% { opacity: 0.92 }; 14% { opacity: 0.86 }; 15% { opacity: 0.73 }; 16% { opacity: 0.76 }; 17% { opacity: 1.04 }; 18% { opacity: 0.42 }; 19% { opacity: 0.99 }; 20% { opacity: 0.53 }; 21% { opacity: 0.76 }; 22% { opacity: 1.12 }; 23% { opacity: 1.22 }; 24% { opacity: 0.79 }; 25% { opacity: 0.36 }; 26% { opacity: 0.8 }; 27% { opacity: 0.57 }; 28% { opacity: 1.28 }; 29% { opacity: 1.05 }; 30% { opacity: 0.38 }; 31% { opacity: 0.85 }; 32% { opacity: 1.23 }; 33% { opacity: 1.07 }; 34% { opacity: 0.41 }; 35% { opacity: 0.64 }; 36% { opacity: 0.4 }; 37% { opacity: 0.63 }; 38% { opacity: 0.97 }; 39% { opacity: 1.03 }; 40% { opacity: 0.84 }; 41% { opacity: 1.34 }; 42% { opacity: 0.78 }; 43% { opacity: 0.69 }; 44% { opacity: 1.17 }; 45% { opacity: 0.64 }; 46% { opacity: 1.04 }; 47% { opacity: 1.02 }; 48% { opacity: 0.65 }; 49% { opacity: undefined }; 50% { opacity: 1 }; 
+        }
+    
+.inactive {
+  
+  filter: contrast(105%) brightness(10%) grayscale(2%);;
+  animation: none;
+  opacity: 1;
+}
+
+@media only screen and (max-width: 1111992px) {
+  #toggleImage {
+  animation: flicker 0s infinite;
+  line-height: 0px; 
+  transform: rotate(-13deg); 
+  border-radius: 100%; 
+  position: absolute; 
+  margin: 0px;
+  top: 66px;
+  left: 10px; 
+  z-index:1;
+}
+
+body {
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+#t {
+  position: relative; left: -8px; top: 77px; transform: rotate(18deg); z-index: 1; }
+}
+
+
+@media only screen and (min-width: 992px) {
+  #toggleImage {
+  animation: flicker 0.1s infinite;
+  line-height: 0px; 
+  transform: rotate(-13deg); 
+  border-radius: 100%; 
+  position: relative; 
+  top: 56px;
+  left: 353px; 
+  z-index:1;
+
+}
+body {
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+#t {
+  position: relative; left: 178px; top: 77px; transform: rotate(18deg); z-index: 1; }
+}
+
+
+
+
+ 
+
+#t {transition-duration: 0.2s;}
+#t:hover {
+  
+  filter: brightness(60%);
+  
+}
+
+#t:active {
+  
+  filter: brightness(60%) contrast(70%);
+  
+}
+
+
+
+#wires {
+  
+  mix-blend-mode: plus-darker;
+  
+}
+
+#buttons {
+  
+      background: rgba(255, 255, 255, 0.01);
+      border-radius: 1.2%;
+      width: 380px; 
+      border: 4px solid rgba(255, 255, 255, 0.05);
+      background-image: url('images/background/stripes.png');
+      background-size: 10px;
+      padding: 0px;
+      right: -14px;
+      border-radius: 5px;
+      height: 33px;
+      top: 7px;
+      left: 213px;
+      position: relative;
+      overflow: hidden;
+}
+
+a {
+  color: yellow;
+  text-decoration: none;
+}
+
+a {
+            width: 100%;
+            height: 50px;
+            font-size: 10px;
+            background: none;
+            color: grey;
+            border: none;
+            transition: transform 0.3s;
+            text-align: left;
+            
+        }
+        
+        a:hover {
+            color: white;
+        }
+        
+        .caution {
+          
+          background: repeating-linear-gradient( 45deg, yellow, yellow 30px, gold 30px, gold 60px );
+          border: 2px dotted black;
+          font-family: starlight;
+          transform: rotate(4deg);
+          width: 150%;
+          position: relative;
+          left: -48px;
+          color: black;
+          bottom: 10px;
+          height:20px;
+          line-height: 20px;
+        }
+        
+        .caution2 {
+          font-family: starlight;
+          background: repeating-linear-gradient( 45deg, yellow, yellow 30px, gold 30px, gold 60px );
+          border: 2px dotted black;
+          transform: rotate(-6deg);
+          width: 150%;
+          position: relative;
+          left: -52px;
+          color: black;
+          bottom: 40px;
+          height:20px;
+          line-height: 20px;
+        }
+        
+        li {
+          list-style-type: "//";
+          padding-inline-start: -5ch;
+}
+        }
+        button {
+          filter: none;
+        }
+        button:hover {
+          filter: brightness(80%);
+          cursor:url(https://imgur.com/ONVDMqu), default;
+        }
+        
+          button {
+            color: white;
+            font-family: "n", sans-serif;
+            background: darkblue;
+            height: 30px;
+            width: 100%;
+            border-color: darkblue;
+          }
+          
+            button:hover {
+            line-height: 1px;
+          }
+
+::selection {
+  background: rgba( 0, 0, 255, 0.5);
+}
+
+.easteregg {
+  color: goldenrod;
+}
+
+#straw:hover {
+  top: 0px;
+}
+
+flex {
+  display: flex;
+  
+}
+
+  </style>
+  </head>
+  <body>
+   <script>
+        function toggleImage() {
+            var img = document.getElementById("t");
+            if (img.src.includes("../dimden.dev/images/electricity_on.png")) {
+                img.src = "../dimden.dev/images/electricity_off.png";
+            } else {
+                img.src = "../dimden.dev/images/electricity_on.png";
+            }
+        }
+        
+        function toggle() {
+          document.getElementById('toggleImage').classList.toggle('inactive')
+        }
+    </script>
+
+<br><br>
+  <img src="images/assets/welcome.gif" width="150px" style=""  id="toggleImage">
+  <img id="t" title="Turn off backlight." src="../dimden.dev/images/electricity_on.png" onclick="toggle();toggleImage()" alt="Image" width="35">
+    <div id="box">
+      <div id="warning">
+        <div class="caution">HUG MODE ACTIVATED HUG MODE ACTIVATED HUG MODE</div>
+        <div class="caution2">BEAR LOCKED PROTOCOL BEAR LOCKED PROTOCOL BEAR</div>
+  
+  <p>🐻 <b>Bear Locked Protocol</b><br>
+  When price dips, holders can 'hug' the protocol by locking tokens — reducing circulating supply and earning bonus rewards.<br>
+  Ticker: $HUG</p>
+
+  <h3>🧬 LORE</h3>
+  <p>When markets turn cold, panic spreads fast.<br>
+  But some refuse to sell.<br>
+  They don't flee — they hug.</p>
+
+  <p>Bear Locked is the protocol of comfort and conviction —<br>
+  a system that rewards holders who choose stillness when fear rises.</p>
+
+  <p>Every time the price dips below a key threshold,<br>
+  holders can lock their tokens temporarily,<br>
+  reducing circulating supply and helping stabilize the market.</p>
+
+  <p>The more you hug during the dip,<br>
+  the stronger the rebound —<br>
+  and the warmer the reward.</p>
+
+  <p>It's not staking.<br>
+  It's emotional support for the chain.</p>
+
+  <h3>⚙️ FEATURES</h3>
+  <ul>
+    <li><b>Hug Mechanic:</b> Lock tokens during price dips</li>
+    <li><b>Dynamic Reward Boosts:</b> Higher multipliers for deeper dips</li>
+    <li><b>Supply Reduction:</b> Locked tokens removed from circulation</li>
+    <li><b>Bear Meter Dashboard:</b> Visual market sentiment tracker</li>
+    <li><b>Cooldown System:</b> Prevent farming abuse</li>
+    <li><b>Warmest Wallet Rank:</b> Reward consistent huggers</li>
+    <li><b>Treasury Auto-Refill:</b> Sustainable reward cycles</li>
+  </ul>
+
+  <h3>⚙️ HOW IT WORKS</h3>
+  <ol>
+    <li>Price dip detected via oracle</li>
+    <li>Hug Mode activates</li>
+    <li>Users lock tokens to hug()</li>
+    <li>Supply reduces, rewards accumulate</li>
+    <li>Price stabilizes - rewards distributed</li>
+    <li>Tokens unlock, cooldown begins</li>
+  </ol>
+
+  <h3>🧠 COMMUNITY ETHOS</h3>
+  <p>When the market dips, we don't dump — we hug.<br>
+  Bear Locked is not about greed.<br>
+  It's about unity, timing, and mutual reinforcement.</p>
+
+  <p>Panic destroys liquidity.<br>
+  Conviction rebuilds it.</p>
+
+  <p>Every hug matters.<br>
+  Every lock heals the market.</p>
+
+  <br>
+  <p><b>Token:</b> $HUG<br>
+  <b>Network:</b> Solana<br>
+  <b>Purpose:</b> Reduce panic selling and reward conviction</p>
+
+    <flex><a href="home.html" id="enter"><button>ENTER PROTOCOL</button></a> 
+    <a href="javascript:history.back()"><button>NOT READY TO HUG</button></a></flex>
+
+       
+     
+      </div>
+      
+      <!-- wires below, caution! -->
+<div id="wires">
+ <div style="border-bottom: 1px solid red; position: relative; top: 10px; right: 20px; width: 150px; transform: rotate(-18deg); border-radius: 1px;"></div>
+ <div style="border-bottom: 1px solid blue; position: relative; top: 10px; right: 15px; width: 180px; transform: rotate(-15deg); border-radius: 1px;"></div>
+ <div style="border-bottom: 1px solid yellow; position: relative; top: 11px; right: 15px; width: 155px; transform: rotate(-20deg); border-radius: 1px;"></div>
+ <div style="border-bottom: 1px solid green; position: relative; top: 13px; right: 15px; width: 160px; transform: rotate(-20deg); border-radius: 1px;"></div>
+ <div style="border-bottom: 1px solid #221; position: relative; top: 13px; right: 15px; width: 160px; transform: rotate(-18deg); border-radius: 1px;"></div>
+ <div style="border-bottom: 1px solid #221; position: relative; top: 13px; right: 15px; width: 160px; transform: rotate(-10deg); border-radius: 1px;"></div>
+ <div style="border-bottom: 1px solid #221; position: relative; top: 13px; right: 15px; width: 160px; transform: rotate(-16deg); border-radius: 1px;"></div>
+</div>
+<!-- ok, you can stop being sneaky now. the wires above us ended. --> 
+      <div id="toys">
+        <img src="logo.png" alt="Bear Locked Logo" width="500" height="500" style="max-width: 100%; border-radius: 40%; height: auto;">
+      </div>
+      
+
+      <a class="back" style="position: relative; top: 4px; right: 75px; font-size: 15px; text-shadow: rgba(0, 0, 0, 0.1) 0px 5px 0px; color:black;" href="javascript:history.back()">PUMPFUN</a>
+    </div>
+    
+    
+
+   <center><p class="easteregg" style="text-align: center; font-size: 7px;" title="1/20">BEAR LOCKED PROTOCOL - $HUG</p></center>
+   
+    <p style="color: black; font-size: 6px; text-align: center; opacity: 1;">(hosted on <a href="http://neocities.org/" style="color: grey; text-decoration: none; font-size: 6px;">neocities</a>) (<a href="http://github.com/udrr/underwhite.neocities.org" style="color: grey; text-decoration: none; font-size: 6px;">source code</a>)</p>
+    <a href="http://underwhite.straw.page/"><img width="100px" src="images/assets/straw-min.png" style="position: absolute; top: 5px; right: 330px;" id="straw"></a>
+    <!-- end of html -->
+    <audio id="audio" src="https://files.catbox.moe/tlpdz9.mp3" preload="auto"></audio>
+    <audio src="https://files.catbox.moe/d1zfk3.mp3" id="myAudio"></audio>
+   
+   <script>
+     function toggle(){
+       document.getElementById("myAudio").play();
+       document.getElementById('toggleImage').classList.toggle('inactive')
+     }
+   </script>
+<script type="text/javascript">
+// <![CDATA[
+var colours=new Array("rgba(255, 255, 255, 1)", "rgba(255, 255, 255, 1)", "rgba(255, 255, 255, 1)", "rgba(255, 255, 255, 1)"); // colours for top, right, bottom and left borders and background of bubbles
+var bubbles=100; // maximum number of bubbles on screen
+var over_or_under="over"; // set to "over" for bubbles to always be on top, or "under" to allow them to float behind other objects
+
+/****************************
+* JavaScript Bubble Cursor  *
+*(c)2010-13 mf2fm web-design*
+*  http://www.mf2fm.com/rv  *
+* DON'T EDIT BELOW THIS BOX *
+****************************/
+var x=ox=400;
+var y=oy=300;
+var swide=800;
+var shigh=600;
+var sleft=sdown=0;
+var bubb=new Array();
+var bubbx=new Array();
+var bubby=new Array();
+var bubbs=new Array();
+var sploosh=true;
+
+function addLoadEvent(funky) {
+  var oldonload=window.onload;
+  if (typeof(oldonload)!='function') window.onload=funky;
+  else window.onload=function() {
+    if (oldonload) oldonload();
+    funky();
+  }
+}
+
+addLoadEvent(buble);
+
+function buble() { if (document.getElementById) {
+  var i, rats, div;
+  for (i=0; i<bubbles; i++) {
+    rats=createDiv("3px", "3px");
+    rats.style.visibility="hidden";
+	rats.style.zIndex=(over_or_under=="over")?"1001":"0";
+
+    div=createDiv("auto", "auto");
+    rats.appendChild(div);
+    div=div.style;
+    div.top="1px";
+    div.left="0px";
+    div.bottom="1px";
+    div.right="0px";
+    div.borderLeft="1px solid "+colours[3];
+    div.borderRight="1px solid "+colours[1];
+
+    div=createDiv("auto", "auto");
+    rats.appendChild(div);
+    div=div.style;
+    div.top="0px";
+    div.left="1px";
+    div.right="1px";
+    div.bottom="0px"
+    div.borderTop="1px solid "+colours[0];
+    div.borderBottom="1px solid "+colours[2];
+
+    div=createDiv("auto", "auto");
+    rats.appendChild(div);
+    div=div.style;
+    div.left="1px";
+    div.right="1px";
+    div.bottom="1px";
+    div.top="1px";
+    div.backgroundColor=colours[4];
+    if (navigator.appName=="Microsoft Internet Explorer") div.filter="alpha(opacity=50)";
+    else div.opacity=0.5;
+    document.body.appendChild(rats);
+    bubb[i]=rats.style;
+  }
+  set_scroll();
+  set_width();
+  bubble();
+}}
+
+function bubble() {
+  var c;
+  if (Math.abs(x-ox)>1 || Math.abs(y-oy)>1) {
+    ox=x;
+    oy=y;
+    for (c=0; c<bubbles; c++) if (!bubby[c]) {
+      bubb[c].left=(bubbx[c]=x)+"px";
+      bubb[c].top=(bubby[c]=y-3)+"px";
+      bubb[c].width="3px";
+      bubb[c].height="3px"
+      bubb[c].visibility="visible";
+      bubbs[c]=3;
+      break;
+    }
+  }
+  for (c=0; c<bubbles; c++) if (bubby[c]) update_bubb(c);
+  setTimeout("bubble()", 40);
+}
+
+document.onmousedown=splash;
+document.onmouseup=function(){clearTimeout(sploosh);};
+
+function splash() {
+  ox=-1;
+  oy=-1;
+  sploosh=setTimeout('splash()', 100);
+}
+
+function update_bubb(i) {
+  if (bubby[i]) {
+    bubby[i]-=bubbs[i]/2+i%2;
+    bubbx[i]+=(i%5-2)/5;
+    if (bubby[i]>sdown && bubbx[i]>sleft && bubbx[i]<sleft+swide+bubbs[i]) {
+	  if (Math.random()<bubbs[i]/shigh*2 && bubbs[i]++<8) {
+		bubb[i].width=bubbs[i]+"px";
+		bubb[i].height=bubbs[i]+"px";
+	  }
+      bubb[i].top=bubby[i]+"px";
+      bubb[i].left=bubbx[i]+"px";
+    }
+    else {
+      bubb[i].visibility="hidden";
+      bubby[i]=0;
+      return;
+    }
+  }
+}
+
+document.onmousemove=mouse;
+function mouse(e) {
+  if (e) {
+    y=e.pageY;
+    x=e.pageX;
+  }
+  else {
+    set_scroll();
+    y=event.y+sdown;
+    x=event.x+sleft;
+  }
+}
+
+window.onresize=set_width;
+function set_width() {
+  var sw_min=999999;
+  var sh_min=999999;
+  if (document.documentElement && document.documentElement.clientWidth) {
+    if (document.documentElement.clientWidth>0) sw_min=document.documentElement.clientWidth;
+    if (document.documentElement.clientHeight>0) sh_min=document.documentElement.clientHeight;
+  }
+  if (typeof(self.innerWidth)=='number' && self.innerWidth) {
+    if (self.innerWidth>0 && self.innerWidth<sw_min) sw_min=self.innerWidth;
+    if (self.innerHeight>0 && self.innerHeight<sh_min) sh_min=self.innerHeight;
+  }
+  if (document.body.clientWidth) {
+    if (document.body.clientWidth>0 && document.body.clientWidth<sw_min) sw_min=document.body.clientWidth;
+    if (document.body.clientHeight>0 && document.body.clientHeight<sh_min) sh_min=document.body.clientHeight;
+  }
+  if (sw_min==999999 || sh_min==999999) {
+    sw_min=800;
+    sh_min=600;
+  }
+  swide=sw_min;
+  shigh=sh_min;
+}
+
+window.onscroll=set_scroll;
+function set_scroll() {
+  if (typeof(self.pageYOffset)=='number') {
+    sdown=self.pageYOffset;
+    sleft=self.pageXOffset;
+  }
+  else if (document.body && (document.body.scrollTop || document.body.scrollLeft)) {
+    sdown=document.body.scrollTop;
+    sleft=document.body.scrollLeft;
+  }
+  else if (document.documentElement && (document.documentElement.scrollTop || document.documentElement.scrollLeft)) {
+    sleft=document.documentElement.scrollLeft;
+    sdown=document.documentElement.scrollTop;
+  }
+  else {
+    sdown=0;
+    sleft=0;
+  }
+}
+
+function createDiv(height, width) {
+  var div=document.createElement("div");
+  div.style.position="absolute";
+  div.style.height=height;
+  div.style.width=width;
+  div.style.overflow="hidden";
+  div.style.backgroundColor="transparent";
+  return (div);
+}
+// ]]>
+</script>
+  </body>
+</html>
